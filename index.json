@@ -1,0 +1,32 @@
+{
+  "name": "ymmr Tools",
+  "id": "dev.ymmr.vpm",
+  "author": "ymmr",
+  "url": "https://lovemqll.github.io/vpm/index.json",
+  "packages": {
+    "dev.ymmr.ma-ready-setup": {
+      "versions": {
+        "0.3.0": {
+          "name": "dev.ymmr.ma-ready-setup",
+          "displayName": "ymmr MA Ready Setup",
+          "version": "0.3.0",
+          "unity": "2022.3",
+          "description": "Modular Avatar に対応していない髪やアクセサリーのPrefabを、MA対応の形に変換するエディター拡張です。",
+          "author": {
+            "name": "ymmr",
+            "url": "https://x.com/yumemiru_vrc"
+          },
+          "license": "SEE LICENSE IN 利用規約.md",
+          "vpmDependencies": {
+            "nadena.dev.modular-avatar": ">=1.19.0"
+          },
+          "legacyFolders": {
+            "Assets\\ymmr\\MAReadySetup": "436d96fe678da1a478834f741e6d1243"
+          },
+          "url": "https://lovemqll.github.io/vpm/dev.ymmr.ma-ready-setup-0.3.0.zip",
+          "zipSHA256": "f14d8f9c5c974aa27ac64c52624062d39c5c4449bd97ed31c74376724990b039"
+        }
+      }
+    }
+  }
+}
